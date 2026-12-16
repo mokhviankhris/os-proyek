@@ -1,0 +1,4 @@
+CPU: AMD Ryzen 5 8645HS w/ Radeon 760M Graphics
+Thread (nproc): 12
+RAM: 15 GiB (swap 4 GiB)
+Docker: 29.10.2, build 57d3ebd
